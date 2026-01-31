@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Auto-KS | Instalatérské služby Praha</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            margin-bottom: 10px;
+        }
+        section {
+            padding: 70px 10%;
+        }
+        .btn {
+            background: #ff6b00;
+            color: #fff;
+            padding: 14px 28px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            display: inline-block;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url("https://images.unsplash.com/photo-1581574203920-1e4c3f5c3b4f");
+            background-size: cover;
+            color: white;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .hero form {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            color: #000;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        .services, .why, .faq, .gallery {
+            background: #f7f7f7;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .cta {
+            background: #ff6b00;
+            color: white;
+            text-align: center;
+        }
+        footer {
+            background: #111;
+            color: #aaa;
+            padding: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Spolehlivý instalatér v Praze<br>Rychle. Kvalitně. Férově.</h1>
+        <p>
+            Potřebuješ opravit vodu, topení nebo odpad?  
+            Jsme Auto-KS – instalatérské služby s hodnocením ⭐ 4,8 / 5 na Googlu.
+        </p>
+        <p><strong>📞 773 776 138</strong></p>
+        <a href="tel:773776138" class="btn">Zavolat hned</a>
+    </div>
+
+    <form>
+        <h3>Nezávazná poptávka</h3>
+        <input type="text" placeholder="Jméno" required>
+        <input type="tel" placeholder="Telefon" required>
+        <textarea placeholder="S čím potřebuješ pomoct?" rows="4"></textarea>
+        <button class="btn" type="submit">Odeslat</button>
+    </form>
+</section>
+
+<!-- SLUŽBY -->
+<section class="services">
+    <h2>Naše služby</h2>
+    <div class="grid-3">
+        <div class="box">
+            <h3>🚿 Instalatérské práce</h3>
+            <p>Opravy a montáže vodovodů, baterií, WC, umyvadel a sprch.</p>
+        </div>
+        <div class="box">
+            <h3>🔥 Topení</h3>
+            <p>Opravy radiátorů, výměny ventilů, odvzdušnění a servis.</p>
+        </div>
+        <div class="box">
+            <h3>🧯 Odpady</h3>
+            <p>Čištění a opravy ucpaných odpadů, sifonů a potrubí.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROČ MY -->
+<section class="why">
+    <h2>Proč si vybrat právě nás?</h2>
+    <div class="grid-3">
+        <div class="box">✔ Rychlý výjezd po Praze</div>
+        <div class="box">✔ Férové ceny bez skrytých poplatků</div>
+        <div class="box">✔ Zkušenosti a precizní práce</div>
+        <div class="box">✔ Hodnocení 4,8★ na Googlu</div>
+        <div class="box">✔ Osobní přístup</div>
+        <div class="box">✔ Čistá práce, žádný nepořádek</div>
+    </div>
+</section>
+
+<!-- GALERIE -->
+<section class="gallery">
+    <h2>Ukázky naší práce</h2>
+    <div class="grid-3">
+        <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a">
+        <img src="https://images.unsplash.com/photo-1600566753051-f0c3c6c02f92">
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+    <h2>Časté dotazy</h2>
+    <div class="box">
+        <p><strong>Jak rychle přijedete?</strong><br>
+        Většinou ještě ten samý den.</p>
+
+        <p><strong>Kolik to bude stát?</strong><br>
+        Cenu říkáme předem – žádná překvapení.</p>
+
+        <p><strong>Pracujete i o víkendech?</strong><br>
+        Ano, po domluvě.</p>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Máte problém s vodou nebo topením?</h2>
+    <p>Zavolejte nám hned a my se o to postaráme.</p>
+    <a href="tel:773776138" class="btn">📞 773 776 138</a>
+</section>
+
+<footer>
+    Auto-KS • Lublaňská 1723/35, 120 00 Praha • © 2026
+</footer>
+
+</body>
+</html>
